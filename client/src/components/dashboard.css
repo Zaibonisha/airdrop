@@ -1,0 +1,427 @@
+/* Container */
+.dashboard-container {
+  padding: 30px;
+  background: #f4f4f7;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* Hero Section */
+.hero-card {
+  background: linear-gradient(135deg, #7c3aed, #3b82f6);
+  padding: 40px;
+  border-radius: 25px;
+  color: white;
+  margin-bottom: 30px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-card h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.hero-card p {
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #555;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Total Balance */
+.balance-value {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Wallet errors */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Wallet List */
+.wallet-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wallet-item {
+  background: #f7f7fc;
+  padding: 12px 15px;
+  border-radius: 15px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wallet-item strong {
+  font-size: 15px;
+}
+
+.date {
+  font-size: 12px;
+  color: #888;
+}
+
+.amount {
+  font-weight: bold;
+}
+.add-wallet-section {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* If AddWallet has input fields and buttons, style them */
+.add-wallet-section input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.add-wallet-section button {
+  padding: 10px 15px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-wallet-section button:hover {
+  background-color: #45a049;
+}
+
+
+/* Activity Header Labels */
+.activity-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #777;
+  text-align: center;
+}
+
+/* Heatmap Grid */
+.activity-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.activity-box {
+  height: 26px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.activity-box:hover {
+  transform: scale(1.1);
+}
+
+/* Heatmap Colors */
+.heat-low {
+  background: #e6ddff;
+}
+
+.heat-medium {
+  background: #b197ff;
+}
+
+.heat-high {
+  background: #7d4dff;
+}
+
+/* Stats Section */
+.activity-stats {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.activity-stats div h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+.activity-stats div p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* PAGE CONTAINER */
+.page-container {
+  padding: 40px;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn {
+  background: #7c3aed;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #5b21b6;
+}
+
+/* WEBHOOK BOX */
+.webhook-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f3f0ff;
+  border-left: 4px solid #7c3aed;
+  border-radius: 12px;
+}
+
+.webhook-box code {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* INTEGRATION STATUS */
+.integration-status {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.connected {
+  color: #059669;
+  font-weight: bold;
+}
+
+.disconnected {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* WORKFLOW LIST */
+.workflow-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.workflow-list li {
+  margin-bottom: 8px;
+  color: #444;
+  font-size: 14px;
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between; /* Logo left, links right */
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f3f3f3;
+  gap: 15px;
+}
+
+/* Logo styling */
+.dashboard-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+/* Right-side container for links and logout */
+.header-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.make-link {
+  padding: 8px 16px;
+  background-color: #1890ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.make-link:hover {
+  background-color: #40a9ff;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #ff7875;
+}
+
+.integration-input {
+  width: 100%;
+  padding: 12px 16px;           /* bigger padding for comfort */
+  margin-top: 10px;              /* space from previous element */
+  border: 1px solid #ccc;        /* subtle border */
+  border-radius: 8px;            /* smoother rounded corners */
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;     /* smooth focus transition */
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1); /* subtle inner shadow */
+}
+
+.integration-input:focus {
+  border-color: #7c3aed;          /* purple border on focus */
+  box-shadow: 0 0 5px rgba(124, 58, 237, 0.4); /* glow effect */
+  outline: none;                  /* remove default outline */
+}
+
+/* Add spacing between integration input and button */
+.integration-input + .primary-btn {
+  margin-top: 15px;               /* more breathing room */
+  display: block;
+}
+.reset-btn {
+  padding: 8px 12px;      /* smaller than primary button */
+  background-color: #ff7875; /* red-ish to indicate reset */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content;       /* shrink to content width */
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.reset-btn:hover {
+  background-color: #ff4d4f;
+}
+
+/* AUTOMATIONS CARD */
+/* Automations card styles */
+.automation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.automation-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.automation-item:last-child {
+  border-bottom: none;
+}
+
+/* Default automation text */
+.automation-item strong {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Status text */
+.automation-item span {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Links for Discord & Telegram */
+.automation-link {
+  text-decoration: none;
+  color: white;
+  background-color: #5865f2; /* Discord blue */
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.automation-link:hover {
+  background-color: #4752c4; /* darker Discord blue */
+}
+
+/* Telegram specific */
+.automation-link[href="/telegram"] {
+  background-color: #26a5de; /* Telegram blue */
+}
+
+.automation-link[href="/telegram"]:hover {
+  background-color: #1d8bbf;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+}

@@ -1,0 +1,72 @@
+.integration-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: 'Inter', sans-serif;
+}
+
+.integration-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.integration-header h2 {
+  font-size: 2rem;
+  color: #1a1a1a;
+}
+
+.back-link {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.integration-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.integration-content h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.integration-content ol {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.integration-content li {
+  margin-bottom: 10px;
+}
+
+.integration-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.copy-btn, .external-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.copy-btn:hover, .external-btn:hover {
+  background-color: #0056b3;
+}
