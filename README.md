@@ -33,8 +33,8 @@ This app is ideal for crypto users, automation builders, and workflow engineers.
 - JWT Authentication  
 
 ### **Hosting / Deployment**
-- Choreo (Backend + Frontend compatible)  
-- Works seamlessly with Vercel / Netlify  
+- Render (Backend + Frontend )  
+
 
 ---
 
